@@ -2,7 +2,7 @@
 <template>
   <div class="flex flex-row justify-between w-full px-4 pt-4">
     <img
-      src="../public/full_logo.png"
+      src="/full_logo.png"
       alt="Clear Lakes Dental"
       class="w-[256px] h-[152px]"
     />
